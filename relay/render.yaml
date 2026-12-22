@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: sovereign-secrets-relay
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: SOVEREIGN_DB
+        value: ":memory:"
